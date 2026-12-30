@@ -28,7 +28,7 @@ footer { border-top:1px solid var(--line); color:var(--soft); font-size:14px; pa
 <header><div class="wrap">
 <nav><a href="index.html">Halo</a><a href="index.html">Support</a><a href="privacy.html" aria-current=page>Privacy</a></nav>
 <h1>Privacy Policy</h1>
-<p class="date">Updated December 27, 2026</p>
+<p class="date">Updated December 29, 2026</p>
 <p class="lead">Halo keeps your browsing on your device and, if you turn on syncing, in your own private iCloud. It has no accounts of its own, no ads and no analytics, and its developer never receives your history, passwords, pages or anything you type.</p>
 </div></header>
 <main class="wrap">
@@ -36,11 +36,12 @@ footer { border-top:1px solid var(--line); color:var(--soft); font-size:14px; pa
 <h2>What stays on your device</h2>
 <p>Halo saves these on your Mac, iPad or iPhone so it can work. Halo doesn’t send them to its developer, and they only go to iCloud if you turn on Sync with iCloud.</p>
 <ul>
-<li><strong>Browsing:</strong> history, bookmarks, your Reading List, open and recently closed tabs, downloads, cookies and website data.</li>
+<li><strong>Browsing:</strong> history, bookmarks, your Reading List, flags with the note and sentence you gave them, open and recently closed tabs, downloads, cookies and website data, and the pages you chose Keep for when Halo asked if you were done.</li>
 <li><strong>What the start page suggests:</strong> which sites you visit and when, and how far down an article you were. This never syncs.</li>
 <li><strong>Passwords</strong> you choose to save, kept in the device’s Keychain.</li>
-<li><strong>Settings and things you make:</strong> profiles, site styles, widgets, Halo Pages, looks and notes.</li>
+<li><strong>Settings and things you make:</strong> profiles, site styles, widgets, Halo Pages, looks, notes and rules. What your rules did today is only kept until you quit Halo. Rules never sync.</li>
 <li><strong>About You</strong> and other AI settings, if you fill them in.</li>
+<li><strong>Plugins</strong> you add: the cards they give Halo, what you let each one do, what it did, anything you’ve typed on a card and not sent yet, and the sites you follow in Feeds. This never syncs.</li>
 <li><strong>What Jumpstart learns</strong> about the sites you keep or skip.</li>
 <li><strong>Learn:</strong> your topic, how much you know, your path with the cards you’ve read, any parts you added, and what you told Halo about a card.</li>
 </ul>
@@ -50,7 +51,7 @@ footer { border-top:1px solid var(--line); color:var(--soft); font-size:14px; pa
 <h2>Sync with iCloud</h2>
 <p>Syncing is off until you turn it on in Settings › iCloud. It uses the Apple Account your device is signed in to, so there’s nothing to sign up for. What syncs is stored in your own private iCloud, which Halo’s developer can’t open.</p>
 <ul>
-<li><strong>What syncs:</strong> each device’s name and its open tabs, your favorites and Reading List, the last 90 days of history, your style, start page and toolbar, and the looks you saved. You can turn off each kind on each device.</li>
+<li><strong>What syncs:</strong> each device’s name and its open tabs, your favorites, flags and Reading List, the last 90 days of history, your style, start page and toolbar, and the looks you saved. You can turn off each kind on each device.</li>
 <li><strong>What never syncs:</strong> private tabs, passwords, cookies and website sign-ins, downloads, and About You.</li>
 <li><strong>How it’s protected:</strong> page addresses, titles, settings and pictures are encrypted before they’re stored. Apple holds them under <a href="https://www.apple.com/legal/privacy/">its own privacy policy</a>, and if you use Advanced Data Protection for iCloud, they’re end-to-end encrypted.</li>
 <li><strong>Clearing history</strong> on one device clears it on the others that sync.</li>
@@ -73,6 +74,8 @@ footer { border-top:1px solid var(--line); color:var(--soft); font-size:14px; pa
 <li><strong>Your search engine</strong> receives what you search for, once you submit it.</li>
 <li><strong>Weather.</strong> If you use it, Halo sends the city you enter, and that city’s coordinates, to <a href="https://open-meteo.com/en/terms">Open-Meteo</a>. It never sends your device’s location. Open-Meteo says it keeps request logs, which can include IP addresses and coordinates, for up to 90 days.</li>
 <li><strong>Learn.</strong> If you set a topic in the start page’s Learn widget, Halo looks up that topic, any part you add to your path, and articles related to them, on <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikipedia</a>, and loads their pictures from there. Nothing is looked up before you set a topic. Wikipedia isn’t told who you are, how much you know, or what you said about a card. Summaries are made on your device. A web article’s publisher is contacted only when you open it.</li>
+<li><strong>Feeds.</strong> If you add the Feeds plugin and follow a site, Halo asks that site for its latest stories, without your cookies, while the card is on screen.</li>
+<li><strong>Plugins.</strong> Plugins can’t see your browsing. If you add one from a web address, Halo asks its site for its cards, without your cookies, and tells it what you press on them and what you type and send there. If you add one from another app, that goes to the app, on your device. Nothing you type is sent until you add or save it. Each plugin’s maker handles that under their own privacy policy.</li>
 <li><strong>Reading List.</strong> When you save a link without opening it, Halo loads that page once, without your cookies, to work out how long it takes to read.</li>
 <li><strong>Halo Boost, on the Mac only.</strong> If you choose to download it, the files come from <a href="https://huggingface.co/privacy">Hugging Face</a>.</li>
 <li><strong>Update checks, on the Mac only.</strong> Copies that didn’t come from the App Store or TestFlight can ask <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub</a> whether there’s a new version.</li>
@@ -85,9 +88,11 @@ footer { border-top:1px solid var(--line); color:var(--soft); font-size:14px; pa
 <p>Halo asks before using any of these, and works without them. You can change your mind at any time in your device’s settings.</p>
 <ul>
 <li><strong>Camera, microphone and location</strong> are for websites you allow. You choose site by site in Halo, under Settings › Privacy.</li>
+<li><strong>The Camera pane</strong> on Mac and iPad shows you a live picture of yourself, and how loud your microphone is if you ask. Nothing is recorded, saved or sent.</li>
+<li><strong>Talking to Halo</strong> uses the microphone only while you see that it’s listening. Your device turns what you say into text by itself. The sound is never saved or sent, and Halo keeps the words only where you asked for them. Apple may download your language the first time. If you ask for a search or a website, it opens just as if you had typed it.</li>
 <li><strong>Location,</strong> once you’ve allowed it, also sets sunrise and sunset times for the Golden Hour theme and the Sun widget. That’s worked out on your device.</li>
 <li><strong>Calendar and Reminders</strong> show your events and tasks in widgets, and add events you pick from a page. They stay on your device.</li>
-<li><strong>Notifications</strong> are for websites you allow, and for widget and focus alerts.</li>
+<li><strong>Notifications</strong> are for websites you allow, and for widget and focus alerts and the reminders on your flags.</li>
 </ul>
 </section>
 <section>
@@ -103,6 +108,8 @@ footer { border-top:1px solid var(--line); color:var(--soft); font-size:14px; pa
 <li><strong>Passwords:</strong> Settings › Passwords. Delete these before you remove Halo, because the Keychain can keep them after an app is gone.</li>
 <li><strong>What’s in iCloud:</strong> Settings › iCloud › Delete Halo’s Data from iCloud.</li>
 <li><strong>About You:</strong> clear it in Settings › Intelligence.</li>
+<li><strong>Plugins, and the sites you follow in Feeds:</strong> remove the plugin in Settings › Plugins.</li>
+<li><strong>Flags:</strong> open one and choose Take It Down, or remove it from the start page’s Flags card. <strong>Rules:</strong> Settings › Rules.</li>
 <li><strong>Learn:</strong> choose Stop Learning in the widget’s menu.</li>
 <li><strong>Everything else:</strong> on iPad and iPhone, deleting Halo deletes its data from that device.</li>
 </ul>
